@@ -1,0 +1,4 @@
+To Run The Program Make Sure You're inside src Directory (C:\...\src) then run the following commands:
+1) g++ ../src/*.cpp -Ihpp -o fms
+2) ./fms
+These will compile all the files at the same time and then the code from main.cpp will run.
